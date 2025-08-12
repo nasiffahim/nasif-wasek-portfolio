@@ -1,0 +1,80 @@
+{
+  "projects": [
+    {
+      "name": "Education Olympiad",
+      "image": "https://i.ibb.co.com/JRt9w34k/eduoly.png",
+      "viewMoreLink": "/projects/education-olympiad",
+      "techStack": ["Next.js", "Express.js", "MongoDB", "Bootstrap"],
+      "description": "An interactive online quiz-based academic game that allows students to participate individually or competitively engage with classmates.",
+      "liveLink": "https://educationolympiad.com/",
+      "githubClient": "https://github.com/nasiffahim/education-olympiad",
+      "challengesFaced": [
+        "Implementing real-time quiz updates for multiple participants.",
+        "Ensuring secure handling of quiz data and preventing cheating.",
+        "Designing a smooth and responsive UI for all devices."
+      ],
+      "futurePlans": [
+        "Add AI-generated practice questions for personalized learning.",
+        "Introduce leaderboards with seasonal competitions.",
+        "Integrate voice-based answering for accessibility."
+      ]
+    },
+    {
+      "name": "Adventors",
+      "image": "https://i.ibb.co.com/v6W6R9TH/adventor.png",
+      "viewMoreLink": "/projects/adventors",
+      "techStack": ["React", "Express", "MongoDB", "Tailwind", "Stripe"],
+      "description": "A tourism management system that lets users book travel packages, choose guides, and manage trips seamlessly. Integrated with Stripe for secure and smooth payment handling.",
+      "liveLink": "https://tourism-management-syste-506a3.web.app/",
+      "githubClient": "https://github.com/nasiffahim/Adventor_Client",
+      "challengesFaced": [
+        "Integrating Stripe payment gateway with backend booking logic.",
+        "Optimizing package search and filtering for faster performance.",
+        "Managing dynamic guide availability in real-time."
+      ],
+      "futurePlans": [
+        "Add AI-powered travel recommendations based on user preferences.",
+        "Enable multi-language and multi-currency support.",
+        "Implement an offline mode for travelers with limited internet."
+      ]
+    },
+    {
+      "name": "AssignMint",
+      "image": "https://i.ibb.co.com/9mmP0NvG/assignmint.png",
+      "viewMoreLink": "/projects/assignmint",
+      "techStack": ["React", "Express", "MongoDB", "Tailwind", "Daisy UI"],
+      "description": "A MERN-based online group study portal enabling students to create assignments, submit answers, and peer-review submissions through a collaborative marking system.",
+      "liveLink": "https://online-group-study-509ea.web.app/",
+      "githubClient": "https://github.com/nasiffahim/Assignmint-Client",
+      "challengesFaced": [
+        "Implementing a peer-review system with multiple scoring criteria.",
+        "Ensuring fairness and transparency in collaborative grading.",
+        "Managing large volumes of assignment data efficiently."
+      ],
+      "futurePlans": [
+        "Add plagiarism detection for submitted assignments.",
+        "Introduce gamification to encourage active participation.",
+        "Integrate AI-powered feedback suggestions for submissions."
+      ]
+    },
+    {
+      "name": "Recipe Book",
+      "image": "https://i.ibb.co.com/V0Bnd5xV/recipe.png",
+      "viewMoreLink": "/projects/recipe-book",
+      "techStack": ["React", "Express", "MongoDB", "Tailwind", "Daisy UI"],
+      "description": "A simple web app that allows users to add, manage, and share their favorite recipes with others.",
+      "liveLink": "https://recipe-book-94497.web.app/",
+      "githubClient": "https://github.com/nasiffahim/Recipe-Book-Client",
+      "challengesFaced": [
+        "Creating a smooth and intuitive recipe submission form.",
+        "Ensuring data consistency and validation for all entries.",
+        "Designing a responsive UI for mobile and desktop users."
+      ],
+      "futurePlans": [
+        "Add a meal-planning feature based on available ingredients.",
+        "Enable photo and video uploads for recipe steps.",
+        "Introduce a rating and review system for recipes."
+      ]
+    }
+  ]
+}
